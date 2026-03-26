@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NawaraWaves</title>
+    <link href="https://fonts.googleapis.com/css2?family=Monsieur+La+Doulaise&family=Noto+Serif:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <header>
+        <nav class="bar"> 
+            <div class="logo">
+                <h2>NawaraWaves</h2>
+                <span>Where ideas come in waves</span>
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                
+                <li class="dropdown">
+                    <a href="javascript:void(0)" class="dropbtn" id="exploreBtn">Explore ▾</a>
+                    <div class="dropdown-content" id="exploreMenu">
+                        <div class="category-grid">
+                            <a href="#home" class="category-link" data-category="Technology"><span>💻</span> Technology</a>
+                            <a href="#home" class="category-link" data-category="Science"><span>🔬</span> Science</a>
+                            <a href="#home" class="category-link" data-category="Medicine"><span>🏥</span> Medicine</a>
+                            <a href="#home" class="category-link" data-category="Animals"><span>🐾</span> Animals</a>
+                            <a href="#home" class="category-link" data-category="Culture"><span>🎭</span> Culture</a>
+                            <a href="#home" class="category-link" data-category="News"><span>📰</span> News</a>
+                            <a href="#home" class="category-link" data-category="Politics"><span>🏛️</span> Politics</a>
+                            <a href="#home" class="category-link" data-category="Lifestyle"><span>🌸</span> Lifestyle</a>
+                            <a href="#home" class="category-link" data-category="Education"><span>📖</span> Education</a>
+                            <a href="#home" class="category-link" data-category="Travel"><span>✈️</span> Travel</a>
+                            <a href="#home" class="category-link" data-category="Food"><span>🍲</span> Food</a>
+                            <a href="#home" class="category-link" data-category="Entertainment"><span>🎬</span> Entertainment</a>
+                        </div>
+                    </div>
+                </li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#login" class="btn-login-link">Login</a></li>
+                <li>
+                    <select id="language-select" class="lang-dropdown">
+                        <option value="fr">FR</option>
+                        <option value="en">EN</option>
+                        <option value="ar">AR</option>
+                    </select>
+                </li>
+
+                <li>
+                    <button id="theme-toggle" class="theme-btn" aria-label="Changer de thème">
+                        <span class="icon-sun">☀️</span>
+                        <span class="icon-moon">🌙</span>
+                    </button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <section id ="hero" class="hero-box">
+        <img src="Wave Chill GIF by dualvoidanima.gif" alt="Waves Animation" id="hero-gif">
+        <div class="hero-content">
+            <h4>"Where ideas come in waves that spark curiosity and brighten your day"</h4>
+            <div class="hero-search">
+                <input type="text" id="search-input" placeholder="Search for inspiration...">
+                <button class="search-btn">🔍</button>
+            </div>
+        </div>
+        <a href="#home" class="scroll-indicator">↓</a>
+
+    </section>
+    <main id="home" class="container articles-box">
+    
+    <div class="articles-header">
+        <div class="section-title">
+            <h2>Our Waves</h2>
+            <div class="title-underline"></div> <p class="subtitle">Dive into stories that spark curiosity</p>
+        </div>
+
+        <div class="filter-bar">
+            <span class="filter-label">Sort by:</span>
+            <div class="custom-select-wrapper">
+                <select id="sort-select" class="sort-dropdown">
+                    <option value="newest" selected>default</option>
+                    <option value="alphabetical">A to Z (Title)</option>
+                    <option value="reverse">Z to A (Title)</option>
+                </select>
+                <span class="arrow-icon">▾</span>
+            </div>
+        </div>
+    </div>
+
+    <div id="articles-grid" class="articles-grid">
+        
+        <div class="skeleton-card"></div>
+        <div class="skeleton-card"></div>
+        <div class="skeleton-card"></div>
+    </div>
+
+
+
+</main>
+<section id="login" class="login-section">
+    <div class="login-container">
+        <div class="login-visual">
+            <div class="visual-overlay"></div>
+            <h3>Welcome back to the Waves</h3>
+        </div>
+
+        <div class="login-card">
+            <div class="login-header">
+                <h3>Sign In</h3>
+                <p>Enter your details to stay connected.</p>
+            </div>
+
+            <form id="login-form" class="auth-form">
+                <div class="input-group">
+                    <label>Email Address</label>
+                    <input type="email" id="user-email" placeholder="nawara@waves.com" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Password</label>
+                    <input type="password" id="user-pass" placeholder="••••••••" required>
+                </div>
+
+                <div class="form-options">
+                    <label class="remember-me">
+                        <input type="checkbox"> Remember me
+                    </label>
+                    <a href="javascript:void(0)" onclick="openForgot()" class="forgot-link">Forgot password?</a>
+                </div>
+
+                <button type="submit" class="btn-login-submit">Enter the Waves</button>
+            </form>
+
+            <div class="login-footer">
+                <p>Don't have an account? <a href="javascript:void(0)" onclick="openRegister()">Create one</a></p>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="contact" class="contact-section">
+    <div class="container contact-container">
+        
+        <div class="contact-info">
+            <span class="contact-subtitle">Connect with us</span>
+            <h2>Get in Touch</h2>
+            <p>Have a question about a wave or want to contribute? Our team is here to listen and brighten your day.</p>
+            
+            <div class="contact-details">
+                <div class="detail-item">
+                    <span class="detail-icon">✉️</span>
+                    <div>
+                        <h4>Email Us</h4>
+                        <p>hello@nawarawaves.com</p>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-icon">📍</span>
+                    <div>
+                        <h4>Location</h4>
+                        <p>In the flow of the digital world</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="contact-card">
+            <form class="contact-form">
+                <div class="form-row">
+                    <div class="input-group">
+                        <label>Your Name</label>
+                        <input type="text" placeholder="Nawara Nour" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Your Email</label>
+                        <input type="email" placeholder="nawara@example.com" required>
+                    </div>
+                </div>
+                
+                <div class="input-group">
+                    <label>Subject</label>
+                    <select class="contact-select">
+                        <option>General Inquiry</option>
+                        <option>Article Suggestion</option>
+                        <option>Feedback</option>
+                        <option>Collaboration</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label>Message</label>
+                    <textarea placeholder="Write your message here..." rows="5" required></textarea>
+                </div>
+
+                <button type="submit" class="btn-send">Send the Wave</button>
+            </form>
+        </div>
+    </div>
+</section>
+<button id="backToTop" class="floating-circle">↑</button>
+    <svg viewBox="0 0 24 24" width="24" height="24">
+        <path d="M12 4l-8 8h6v8h4v-8h6z" fill="currentColor"/>
+    </svg>
+</button>
+<div id="article-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <div id="modal-body">
+            </div>
+    </div>
+</div>
+<div id="register-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal" onclick="closeSpecificModal('register-modal')">&times;</span>
+        <h2>Join the Waves</h2>
+        <p>Create your account to start exploring.</p>
+        <form id="register-form">
+            <label>FULL NAME</label>
+            <input type="text" placeholder="Your Name" required>
+
+            <label>EMAIL ADDRESS</label>
+            <input type="email" placeholder="nawara@waves.com" required>
+
+            <label>PASSWORD</label>
+            <input type="password" placeholder="••••••••" required>
+
+            <button type="submit" class="auth-btn">Create Account</button>
+        </form>
+    </div>
+</div>
+
+<div id="forgot-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal" onclick="closeSpecificModal('forgot-modal')">&times;</span>
+        <h2>Reset Password</h2>
+        <p>Enter your email to receive a reset link.</p>
+        <form id="forgot-form">
+            <label>EMAIL ADDRESS</label>
+            <input type="email" placeholder="nawara@waves.com" required>
+            <button type="submit" class="auth-btn">Send Reset Link</button>
+        </form>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
